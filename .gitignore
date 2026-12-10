@@ -1,0 +1,17 @@
+# secrets
+.env
+*.env
+
+# system junk
+.DS_Store
+Thumbs.db
+
+# logs and backups
+*.log
+*.bak
+
+# editor settings
+.vscode/
+
+# for later (backend)
+node_modules/
